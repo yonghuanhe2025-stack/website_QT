@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>清泰多传感器教程中心</title>
+
+  <!-- ✅ favicon 使用根目录 logo/清泰logo.ico -->
+  <link rel="icon" href="/logo/清泰logo.ico" type="image/x-icon">
+
+  <style>
+    :root{ --bg:#070312; --neon:#671372; --neon2:#c21875; --text:#f6f2fb; --muted:#c9bfd8; }
+    html,body{height:100%; margin:0; font-family:ui-sans-serif,system-ui,"Microsoft YaHei"; background:
+      radial-gradient(1200px 600px at 20% 10%, rgba(103,19,114,.12), transparent 60%),
+      radial-gradient(900px 500px at 80% 30%, rgba(194,24,117,.10), transparent 55%),
+      var(--bg);
+      color:var(--text); overflow:hidden;
+    }
+
+    /* ===== 科幻背景网格 ===== */
+    .grid{
+      position:absolute; inset:-40px; background:
+        linear-gradient(rgba(103,19,114,.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(103,19,114,.08) 1px, transparent 1px);
+      background-size: 48px 48px;
+      transform: perspective(800px) rotateX(58deg) translateY(220px);
+      filter: drop-shadow(0 0 18px rgba(103,19,114,.22));
+      opacity:.55;
+      animation: drift 10s linear infinite;
+    }
+    @keyframes drift{
+      from{ background-position: 0 0, 0 0; }
+      to  { background-position: 0 96px, 96px 0; }
+    }
+
+    /* ===== 气泡能量球 ===== */
+    .orb{
+      position:absolute; width:520px; height:520px; border-radius:50%;
+      left:-120px; top:-140px;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(103,19,114,.55), rgba(103,19,114,.12) 45%, transparent 70%),
+        radial-gradient(circle at 65% 70%, rgba(194,24,117,.35), transparent 55%);
+      box-shadow: 0 0 80px rgba(103,19,114,.18), 0 0 140px rgba(194,24,117,.10);
+      animation: pulse 4.5s ease-in-out infinite;
+    }
+    @keyframes pulse{ 0%,100%{transform:scale(1)} 50%{transform:scale(1.04)} }
+
+    /* ===== 顶部栏（带logo） ===== */
+    .topbar{
+      position:fixed; left:0; right:0; top:0; z-index:10;
+      display:flex; align-items:center; justify-content:space-between;
+      padding:14px 18px;
+      background: linear-gradient(180deg, rgba(0,0,0,.58), rgba(0,0,0,.10));
+      border-bottom:1px solid rgba(103,19,114,.18);
+      backdrop-filter: blur(10px);
+    }
+    .topbar-left{display:flex; align-items:center; gap:12px;}
+    .topbar-logo{
+      width:68px; height:68px;
+      border-radius:18px;
+      box-shadow: 0 0 22px rgba(103,19,114,.22);
+      background: rgba(255,255,255,.06);
+    }
+    .topbar-title{
+      font-weight:800;
+      letter-spacing:.6px;
+      font-size:14px;
+      opacity:.95;
+    }
+    .topbar-btn{
+      cursor:pointer;
+      border:1px solid rgba(103,19,114,.35);
+      background: linear-gradient(90deg, rgba(103,19,114,.18), rgba(194,24,117,.14));
+      color:#e8f0ff;
+      padding:10px 14px;
+      border-radius:14px;
+      font-weight:700;
+      text-decoration:none;
+      transition: transform .12s ease, box-shadow .12s ease;
+      white-space:nowrap;
+    }
+    .topbar-btn:hover{ transform: translateY(-1px); box-shadow: 0 0 30px rgba(103,19,114,.14); }
+
+    /* ===== 主卡片 ===== */
+    .wrap{ position:relative; height:100%; display:flex; align-items:center; justify-content:center; padding:24px; padding-top:84px; }
+    .card{
+      width:min(980px, 92vw);
+      border:1px solid rgba(103,19,114,.25);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      border-radius:20px;
+      box-shadow: 0 18px 80px rgba(0,0,0,.45);
+      backdrop-filter: blur(10px);
+      padding:28px 28px 22px;
+    }
+    .brand{display:flex; gap:12px; align-items:center;}
+    h1{margin:0; font-size:22px; letter-spacing:.5px;}
+    .sub{opacity:.85; margin-top:6px; line-height:1.6; font-size:14px;}
+    .row{display:grid; grid-template-columns: 1.2fr .8fr; gap:18px; margin-top:18px;}
+    .panel{
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:16px; padding:14px 14px;
+      background: rgba(0,0,0,.20);
+    }
+    .k{font-size:12px; opacity:.8; margin-bottom:6px;}
+    .v{font-size:14px; line-height:1.7; opacity:.92;}
+    .foot{margin-top:14px; font-size:12px; opacity:.7; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;}
+    @media (max-width:860px){ .row{grid-template-columns:1fr} }
+  </style>
+</head>
+
+<body>
+  <div class="orb"></div>
+  <div class="grid"></div>
+
+  <!-- ✅ 顶部栏：左logo + 标题；右按钮 -->
+  <div class="topbar">
+    <div class="topbar-left">
+      <img class="topbar-logo" src="/logo/清泰logo.ico" alt="清泰logo">
+      <div class="topbar-title">清泰多传感器教程中心 · Tutorial Hub</div>
+    </div>
+    <a class="topbar-btn" href="/home">进入系统 →</a>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+      <div class="brand">
+        <div>
+          <h1>多传感器教学资源总览</h1>
+          <div class="sub">Excel 驱动内容更新 · 分类检索 · YouTube 风格播放 · 内网部署友好</div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="panel">
+          <div class="k">SYSTEM STATUS</div>
+          <div class="v">
+            • Content Source: <b>videos.xlsx</b><br/>
+            • Engine: Excel → JSON Compiler<br/>
+            • Frontend: Sci-Fi Landing + Video Grid<br/>
+            • Mode: Local/LAN Server
+          </div>
+        </div>
+        <div class="panel">
+          <div class="k">QUICK ACTIONS</div>
+          <div class="v">
+            1) 更新 Excel 后运行 <b>run.bat</b><br/>
+            2) 自动生成 <b>data/videos.json</b><br/>
+            3) 访问 <b>http://127.0.0.1:8080</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="foot">
+        <div>© Qingtai Sensor Platform</div>
+        <div>Press <b>Ctrl + C</b> to stop server</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

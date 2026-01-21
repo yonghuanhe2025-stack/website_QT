@@ -1,0 +1,55 @@
+{
+  "generated_at": "2025-12-24 01:24:33",
+  "source_excel": "F:\\外包\\徐洋\\实验箱\\website\\tutorial_site_youtube\\videos.xlsx",
+  "count": 6,
+  "items": [
+    {
+      "category": "试验箱接线说明",
+      "title": "试验箱接线说明",
+      "desc": "试验箱接线说明",
+      "type": "video",
+      "url_b64": "aHR0cDovLzEzMDAzOTc3MTgudm9kLXFjbG91ZC5jb20vOGI0NGQ5Yzl2b2RjcTEzMDAzOTc3MTgvOGZhNjkzZTI1MTQ1NDAzNzA5NTc1NTA5NzAxLzdsb1o0YVkyeEQ0QS5tcDQ=",
+      "id": "v00001"
+    },
+    {
+      "category": "试验箱",
+      "title": "试验箱",
+      "desc": "试验箱",
+      "type": "video",
+      "url_b64": "aHR0cDovLzEzMDAzOTc3MTgudm9kLXFjbG91ZC5jb20vOGI0NGQ5Yzl2b2RjcTEzMDAzOTc3MTgvZGE0NzNkMjI1MTQ1NDAzNzA5NTc2NDAxNTU2L0FFUFo1NlVsREJjQS5tcDQ=",
+      "id": "v00002"
+    },
+    {
+      "category": "毫米波雷达",
+      "title": "毫米波雷达",
+      "desc": "毫米波雷达",
+      "type": "video",
+      "url_b64": "aHR0cDovLzEzMDAzOTc3MTgudm9kLXFjbG91ZC5jb20vOGI0NGQ5Yzl2b2RjcTEzMDAzOTc3MTgvZTYyYjMxMTU1MTQ1NDAzNzA5NTc2OTM4NzY3L1A0VDl6dWN6a1hBQS5tcDQ=",
+      "id": "v00003"
+    },
+    {
+      "category": "激光雷达",
+      "title": "激光雷达",
+      "desc": "激光雷达",
+      "type": "video",
+      "url_b64": "aHR0cDovLzEzMDAzOTc3MTgudm9kLXFjbG91ZC5jb20vOGI0NGQ5Yzl2b2RjcTEzMDAzOTc3MTgvZmJhMzE1YTU1MTQ1NDAzNzA5NTgwNTkwMzQ4L0MzUUZKdjB6TzhBQS5tcDQ=",
+      "id": "v00004"
+    },
+    {
+      "category": "摄像头",
+      "title": "摄像头",
+      "desc": "摄像头",
+      "type": "video",
+      "url_b64": "aHR0cHM6Ly8xMzAwMzk3NzE4LnZvZC1xY2xvdWQuY29tLzhiNDRkOWM5dm9kY3ExMzAwMzk3NzE4LzMzMjQzZjhlNTE0NTQwMzcwOTU3NzkzNjI0OC8zaWxaYXVZbDJSd0EubXA0",
+      "id": "v00005"
+    },
+    {
+      "category": "惯导",
+      "title": "惯导",
+      "desc": "惯导",
+      "type": "video",
+      "url_b64": "aHR0cDovLzEzMDAzOTc3MTgudm9kLXFjbG91ZC5jb20vOGI0NGQ5Yzl2b2RjcTEzMDAzOTc3MTgvMzMyNDNmOGU1MTQ1NDAzNzA5NTc3OTM2MjQ4LzNpbFphdVlsMlJ3QS5tcDQ=",
+      "id": "v00006"
+    }
+  ]
+}

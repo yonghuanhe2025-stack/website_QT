@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>播放</title>
+  <link rel="stylesheet" href="/static/style.css?v=6" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" onclick="location.href='/home'" title="返回教程中心">
+      <div class="logo">▶</div>
+      <div class="brand-text">
+        <div class="brand-title">教程中心</div>
+        <div class="brand-sub">播放页</div>
+      </div>
+    </div>
+
+    <div class="search">
+      <input id="q2" type="text" placeholder="搜索并回车…" />
+      <button id="btnGoHome" class="btn">返回教程中心</button>
+    </div>
+
+    <div class="actions">
+      <span class="badge" id="catBadge">-</span>
+    </div>
+    <div style="position:absolute;right:18px;top:18px"><a class="btn" href="/admin">管理后台</a></div>
+</header>
+
+  <main class="watch-layout">
+    <section class="player">
+      <div class="player-box">
+        <video id="video" controls playsinline></video>
+        <div id="nonVideo" class="nonvideo hidden"></div>
+      </div>
+
+      <h1 id="title" class="watch-title">-</h1>
+      <p id="desc" class="watch-desc"></p>
+    </section>
+
+    <aside class="recommend">
+      <div class="side-title">相关推荐</div>
+      <div id="recList" class="rec-list"></div>
+    </aside>
+  </main>
+
+  <script src="/static/app.js?v=6"></script>
+</body>
+</html>

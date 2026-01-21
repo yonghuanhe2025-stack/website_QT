@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>教程中心</title>
+  <link rel="stylesheet" href="/static/style.css?v=6" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" onclick="location.href='/home'" title="返回教程中心">
+      <div class="logo">▶</div>
+      <div class="brand-text">
+        <div class="brand-title">教程中心</div>
+        <div class="brand-sub">Excel 驱动 · YouTube 风格</div>
+      </div>
+    </div>
+
+    <div class="search">
+      <input id="q" type="text" placeholder="搜索视频、分类、简介…" />
+      <button id="btnSearch" class="btn">搜索</button>
+      <button id="btnClear" class="btn ghost">清除</button>
+    </div>
+
+    <div class="actions">
+      <span id="countBadge" class="badge">0</span>
+    </div>
+    <div style="position:absolute;right:18px;top:18px"><a class="btn" href="/admin">管理后台</a></div>
+</header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="side-title">分类</div>
+      <div id="catList" class="cat-list"></div>
+    </aside>
+
+    <section class="content">
+      <div id="grid" class="video-list"></div>
+      <div id="empty" class="empty hidden">没有匹配结果</div>
+    </section>
+  </main>
+
+  <script src="/static/app.js?v=6"></script>
+</body>
+</html>
